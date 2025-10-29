@@ -1,0 +1,2023 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PuraAventura Tours - Tours Profesionales en Amazonas Perú | Kuelap, Gocta</title>
+  <meta name="description" content="Descubre Kuelap, Gocta, Sarcófagos de Karajía y más maravillas de Amazonas, Perú. Tours profesionales con guías certificados. Reserva ahora tu aventura.">
+  <meta name="keywords" content="tours amazonas, kuelap tours, catarata gocta, sarcófagos karajía, turismo amazonas perú, viajes chachapoyas">
+  <meta name="author" content="PuraAventura Tours">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.puraaventuratours.com/">
+  <meta property="og:title" content="PuraAventura Tours - Tours en Amazonas Perú">
+  <meta property="og:description" content="Descubre las maravillas de Amazonas: Kuelap, Gocta y más. Tours profesionales con los mejores precios.">
+  <meta property="og:image" content="img/logo.png">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://www.puraaventuratours.com/">
+  <meta property="twitter:title" content="PuraAventura Tours - Tours en Amazonas Perú">
+  <meta property="twitter:description" content="Descubre las maravillas de Amazonas: Kuelap, Gocta y más.">
+  <meta property="twitter:image" content="img/logo.png">
+  
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="apple-touch-icon" href="img/logo.png">
+  <link rel="canonical" href="https://www.puraaventuratours.com/">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/10.2.0/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style id="app-style">
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f8f9fa;
+      min-height: 100vh;
+    }
+    
+    /* Hero Section - Estilo Peru Travel */
+    .hero-section {
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.9) 100%),
+                  url('img/fondo.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      height: 95vh;
+      min-height: 700px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    /* Animación sutil de la imagen */
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('img/fondo.jpg');
+      background-size: cover;
+      background-position: center;
+      animation: heroZoom 15s ease-in-out infinite alternate;
+      opacity: 0.6;
+      z-index: 0;
+    }
+    
+    @keyframes heroZoom {
+      0% {
+        transform: scale(1);
+      }
+      100% {
+        transform: scale(1.05);
+      }
+    }
+    
+    /* Overlay más elegante */
+    .hero-section::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.3);
+      z-index: 1;
+    }
+    
+    @keyframes backgroundPan {
+      0% {
+        background-position: center;
+      }
+      100% {
+        background-position: 20% center;
+      }
+    }
+    
+    /* Particles Background Effect */
+    .hero-section::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: 
+        radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+      animation: particleMove 20s ease infinite;
+    }
+    
+    @keyframes particleMove {
+      0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+      }
+      33% {
+        transform: translate(-30px, -30px) rotate(120deg);
+      }
+      66% {
+        transform: translate(30px, -20px) rotate(240deg);
+      }
+    }
+    
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(135deg, rgba(79, 70, 229, 0.85) 0%, rgba(139, 92, 246, 0.85) 100%);
+      animation: gradientShift 10s ease infinite;
+    }
+    
+    @keyframes gradientShift {
+      0%, 100% {
+        opacity: 1;
+      }
+      50% {
+        opacity: 0.8;
+      }
+    }
+    
+    /* Tour Cards - Estilo Elegante */
+    .tour-card {
+      transition: all 0.3s ease;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      position: relative;
+    }
+    
+    .tour-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+      border-color: #2f5957;
+    }
+    
+    /* Badge Moderno */
+    .badge {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      padding: 8px 16px;
+      border-radius: 50px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    
+    /* Botones Elegantes */
+    .btn-primary {
+      background: #2f5957;
+      border: none;
+      padding: 14px 32px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      box-shadow: 0 4px 12px rgba(47, 89, 87, 0.3);
+      transition: all 0.3s ease;
+    }
+    
+    .btn-primary:hover {
+      background: #1e3d3b;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(47, 89, 87, 0.4);
+    }
+    
+    /* Modal Mejorado */
+    .modal {
+      transition: opacity 0.3s ease;
+      backdrop-filter: blur(10px);
+    }
+    
+    .modal-content {
+      background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+      border-radius: 20px;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+    }
+    
+    /* Testimonial Card Mejorado */
+    .testimonial-card {
+      transition: all 0.5s ease;
+      background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+      border-radius: 20px;
+      border: 1px solid rgba(79, 70, 229, 0.1);
+    }
+    
+    .testimonial-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 20px 40px rgba(79, 70, 229, 0.15);
+    }
+    
+    .tour-gallery .swiper-slide {
+      height: 350px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 15px;
+      overflow: hidden;
+    }
+    
+    #map {
+      height: 400px;
+      width: 100%;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .cart-count {
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      color: white;
+      border-radius: 50%;
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      box-shadow: 0 4px 6px rgba(245, 87, 108, 0.4);
+      animation: bounce 1s ease;
+    }
+    
+    @keyframes bounce {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.2);
+      }
+    }
+    
+    .loading-spinner {
+      animation: spin 1s linear infinite;
+    }
+    
+    @keyframes spin {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+    
+    .header-sticky {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 8px 32px rgba(79, 70, 229, 0.1);
+      transition: all 0.3s ease;
+    }
+    
+    .slide-in {
+      animation: slideIn 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    }
+    
+    @keyframes slideIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+    
+    /* WhatsApp floating button - Mejorado */
+    .whatsapp-float {
+      position: fixed;
+      width: 65px;
+      height: 65px;
+      bottom: 25px;
+      left: 25px;
+      background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+      color: #FFF;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 32px;
+      box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: whatsappPulse 2s ease infinite;
+      transition: all 0.3s ease;
+    }
+    
+    .whatsapp-float:hover {
+      background: linear-gradient(135deg, #128c7e 0%, #25d366 100%);
+      transform: scale(1.15) rotate(5deg);
+      box-shadow: 0 15px 40px rgba(37, 211, 102, 0.6);
+    }
+    
+    @keyframes whatsappPulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+      }
+      70% {
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+    
+    /* FAQ Styles - Mejorado */
+    .faq-item {
+      border-radius: 15px;
+      overflow: hidden;
+      margin-bottom: 15px;
+      background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+      border: 1px solid rgba(79, 70, 229, 0.1);
+      transition: all 0.3s ease;
+    }
+    
+    .faq-item:hover {
+      box-shadow: 0 10px 25px rgba(79, 70, 229, 0.1);
+      border-color: rgba(79, 70, 229, 0.3);
+    }
+    
+    .faq-question {
+      cursor: pointer;
+      transition: all 0.3s ease;
+      background: linear-gradient(145deg, #f8f9fa 0%, #ffffff 100%);
+    }
+    
+    .faq-question:hover {
+      background: linear-gradient(145deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+    
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    
+    .faq-item.active .faq-answer {
+      max-height: 500px;
+    }
+    
+    .faq-item.active {
+      box-shadow: 0 15px 35px rgba(79, 70, 229, 0.2);
+    }
+    
+    /* Booking calendar styles - Mejorado */
+    .calendar-available {
+      background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+      color: #059669;
+      border: 2px solid #34d399;
+      transition: all 0.3s ease;
+    }
+    
+    .calendar-available:hover {
+      background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+      transform: scale(1.05);
+    }
+    
+    .calendar-unavailable {
+      background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+      color: #dc2626;
+      border: 2px solid #fca5a5;
+      cursor: not-allowed;
+      opacity: 0.6;
+    }
+    
+    /* Header Mejorado */
+    header {
+      transition: all 0.3s ease;
+    }
+    
+    /* Section Titles Mejorados con efecto brillante */
+    h2 {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      background-size: 200% auto;
+      animation: shimmer 3s linear infinite;
+      filter: drop-shadow(0 2px 4px rgba(102, 126, 234, 0.3));
+    }
+    
+    @keyframes shimmer {
+      0% {
+        background-position: 0% center;
+      }
+      100% {
+        background-position: 200% center;
+      }
+    }
+    
+    /* Nav Links Mejorados */
+    nav a {
+      position: relative;
+      transition: all 0.3s ease;
+    }
+    
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 0;
+      height: 3px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      transition: width 0.3s ease;
+      border-radius: 3px;
+    }
+    
+    nav a:hover::after {
+      width: 100%;
+    }
+    
+    /* Tour Card Images */
+    .tour-card img {
+      transition: all 0.5s ease;
+    }
+    
+    .tour-card:hover img {
+      transform: scale(1.1);
+    }
+    
+    /* Form Inputs Mejorados */
+    input, textarea, select {
+      border-radius: 10px;
+      border: 2px solid #e5e7eb;
+      transition: all 0.3s ease;
+    }
+    
+    input:focus, textarea:focus, select:focus {
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+      outline: none;
+    }
+    
+    /* Button Hover Effects Mejorados */
+    button, a.btn {
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    button::before, a.btn::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 0;
+      height: 0;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.3);
+      transform: translate(-50%, -50%);
+      transition: width 0.6s, height 0.6s;
+    }
+    
+    button:hover::before, a.btn:hover::before {
+      width: 300px;
+      height: 300px;
+    }
+    
+    button:hover, a.btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+    }
+    
+    button:active, a.btn:active {
+      transform: translateY(-1px);
+    }
+    
+    /* Secciones con fondo cohesivo */
+    section {
+      position: relative;
+    }
+    
+    section:nth-child(odd) {
+      background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    }
+    
+    section:nth-child(even) {
+      background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    }
+    
+    /* Efecto de brillo en imágenes */
+    .tour-card img {
+      filter: brightness(1);
+      transition: all 0.5s ease;
+    }
+    
+    .tour-card:hover img {
+      filter: brightness(1.15) saturate(1.2);
+      transform: scale(1.15);
+    }
+    
+    /* Badge con efecto neon */
+    .badge {
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+      animation: badgeGlow 2s ease-in-out infinite;
+    }
+    
+    @keyframes badgeGlow {
+      0%, 100% {
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+      50% {
+        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+      }
+    }
+    
+    /* Header con glassmorphism mejorado */
+    header {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(30px);
+      -webkit-backdrop-filter: blur(30px);
+      border-bottom: 1px solid rgba(102, 126, 234, 0.1);
+    }
+    
+    /* Efecto en inputs */
+    input:focus, textarea:focus, select:focus {
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+      outline: none;
+      transform: scale(1.01);
+    }
+    
+    /* Scrollbar personalizado */
+    ::-webkit-scrollbar {
+      width: 12px;
+    }
+    
+    ::-webkit-scrollbar-track {
+      background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    }
+    
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+      border-radius: 6px;
+      border: 2px solid #f8f9fa;
+    }
+    
+    ::-webkit-scrollbar-thumb:hover {
+      background: linear-gradient(135deg, #764ba2 0%, #f093fb 100%);
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+  <!-- Header -->
+  <header id="main-header" class="bg-white shadow-sm border-b border-gray-100">
+    <div class="container mx-auto px-4 py-4">
+      <div class="flex justify-between items-center">
+        <div class="flex items-center">
+          <a href="javascript:void(0)" class="text-xl font-light tracking-wider text-gray-800">PURAVENTURA <span style="font-weight: 600;">TOURS</span></a>
+        </div>
+        
+        <nav class="hidden md:flex space-x-8">
+          <a href="#tours" class="font-light text-gray-700 hover:text-gray-900 transition-colors uppercase tracking-wider text-sm">Tours</a>
+          <a href="#about" class="font-light text-gray-700 hover:text-gray-900 transition-colors uppercase tracking-wider text-sm">Nosotros</a>
+          <a href="#faq" class="font-light text-gray-700 hover:text-gray-900 transition-colors uppercase tracking-wider text-sm">FAQ</a>
+          <a href="#contact" class="font-light text-gray-700 hover:text-gray-900 transition-colors uppercase tracking-wider text-sm">Contacto</a>
+        </nav>
+        
+          <div class="flex items-center space-x-6">
+          <div class="relative">
+            <a href="javascript:void(0)" class="text-gray-600 hover:text-gray-900">
+              <i class="fas fa-shopping-cart text-lg"></i>
+              <span class="cart-count" id="cart-count">0</span>
+            </a>
+          </div>
+          
+          <div class="flex space-x-4">
+            <a href="https://www.facebook.com/puraaventuratours" target="_blank" class="text-gray-600 hover:text-gray-900">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/puraaventuratours?igsh=MWg3Mm9od3M0Nm9tZg==" target="_blank" class="text-gray-600 hover:text-gray-900">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/51929806255" target="_blank" class="text-gray-600 hover:text-gray-900">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+          
+          <button id="mobile-menu-button" class="md:hidden text-gray-700 hover:text-indigo-600">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+      
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="md:hidden hidden mt-4 pb-4">
+        <nav class="flex flex-col space-y-4">
+          <a href="#tours" class="font-medium text-gray-700 hover:text-indigo-600 transition-colors">Tours</a>
+          <a href="#about" class="font-medium text-gray-700 hover:text-indigo-600 transition-colors">Nosotros</a>
+          <a href="#faq" class="font-medium text-gray-700 hover:text-indigo-600 transition-colors">FAQ</a>
+          <a href="#contact" class="font-medium text-gray-700 hover:text-indigo-600 transition-colors">Contacto</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  
+  <!-- Hero Section -->
+  <section class="hero-section flex items-center justify-center">
+    <div class="text-center px-4 relative z-10" style="z-index: 2;">
+      <div class="hero-content-transform">
+        <h1 class="text-5xl md:text-6xl font-bold text-white mb-6 animate__animated animate__fadeIn" style="font-weight: 300; letter-spacing: 4px;">
+          PURAVENTURA TOURS
+        </h1>
+        <p class="text-xl md:text-2xl font-light text-white mb-4 animate__animated animate__fadeIn animate__delay-1s" style="letter-spacing: 2px;">
+          Descubre Amazonas
+        </p>
+        <p class="text-base md:text-lg text-gray-200 mb-8 animate__animated animate__fadeIn animate__delay-1s max-w-2xl mx-auto px-4">
+          Viajes únicos a los destinos más impresionantes del norte del Perú
+        </p>
+        <div class="flex gap-4 flex-wrap justify-center">
+          <a href="#tours" class="inline-block bg-white text-gray-800 px-8 py-3 rounded-sm text-sm font-semibold hover:bg-gray-100 transition-all duration-300 animate__animated animate__fadeIn animate__delay-2s uppercase tracking-wider">
+            Ver Tours
+          </a>
+          <a href="#contact" class="inline-block border-2 border-white text-white px-8 py-3 rounded-sm text-sm font-semibold hover:bg-white hover:text-gray-800 transition-all duration-300 animate__animated animate__fadeIn animate__delay-2s uppercase tracking-wider">
+            Contactanos
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Floating Elements -->
+    <div class="absolute top-20 left-10 animate-bounce-slow text-6xl opacity-20">🗿</div>
+    <div class="absolute bottom-40 right-10 animate-bounce-slow-delayed text-5xl opacity-20">🏔️</div>
+    <div class="absolute top-1/2 left-20 animate-float text-4xl opacity-15">🌿</div>
+    
+    <style>
+    .animate-bounce-slow {
+      animation: bounce-slow 3s ease-in-out infinite;
+    }
+    @keyframes bounce-slow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+    .animate-bounce-slow-delayed {
+      animation: bounce-slow 3s ease-in-out infinite 1.5s;
+    }
+    .animate-float {
+      animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      33% { transform: translateY(-15px) rotate(5deg); }
+      66% { transform: translateY(5px) rotate(-5deg); }
+    }
+    </style>
+  </section>
+  
+  <!-- Tours Section -->
+  <section id="tours" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+          <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-light text-gray-800 mb-4 tracking-wider">NUESTROS TOURS</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto text-sm">Descubre experiencias únicas en destinos increíbles</p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Tour Card 1 - Kuelap -->
+        <div class="tour-card bg-white rounded-lg overflow-hidden shadow-md">
+          <div class="relative">
+            <img src="img/kuelap.jpg" alt="Fortaleza de Kuelap" class="w-full h-56 object-cover">
+            <span class="badge bg-green-500 text-white">Más vendido</span>
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-center mb-2">
+              <h3 class="text-xl font-bold text-gray-800">Fortaleza de Kuelap</h3>
+              <p class="text-indigo-600 font-bold">S/ 120</p>
+            </div>
+            <div class="flex items-center mb-4">
+              <div class="flex text-yellow-400">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              </div>
+              <span class="text-gray-600 ml-2 text-sm">(156 reseñas)</span>
+            </div>
+            <div class="flex items-center text-gray-600 text-sm mb-4">
+              <i class="far fa-clock mr-2"></i>
+              <span>1 día</span>
+              <i class="fas fa-map-marker-alt mx-2 ml-4"></i>
+              <span>Amazonas, Perú</span>
+            </div>
+            <p class="text-gray-600 mb-6">Descubre la "Machu Picchu del Norte" con teleférico incluido. La fortaleza de los Chachapoyas te espera.</p>
+            <button class="view-tour-details w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700 transition-colors" data-tour-id="1">Ver Detalles</button>
+          </div>
+        </div>
+        
+        <!-- Tour Card 2 - Catarata Gocta -->
+        <div class="tour-card bg-white rounded-lg overflow-hidden shadow-md">
+          <div class="relative">
+            <img src="img/gocta.jpg" alt="Catarata Gocta" class="w-full h-56 object-cover">
+            <span class="badge bg-blue-500 text-white">Nuevo</span>
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-center mb-2">
+              <h3 class="text-xl font-bold text-gray-800">Catarata Gocta</h3>
+              <p class="text-indigo-600 font-bold">S/ 80</p>
+            </div>
+            <div class="flex items-center mb-4">
+              <div class="flex text-yellow-400">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <span class="text-gray-600 ml-2 text-sm">(89 reseñas)</span>
+            </div>
+            <div class="flex items-center text-gray-600 text-sm mb-4">
+              <i class="far fa-clock mr-2"></i>
+              <span>1 día</span>
+              <i class="fas fa-map-marker-alt mx-2 ml-4"></i>
+              <span>Amazonas, Perú</span>
+            </div>
+            <p class="text-gray-600 mb-6">La tercera cascada más alta del mundo con 771 metros. Una caminata inolvidable por el bosque nuboso.</p>
+            <button class="view-tour-details w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700 transition-colors" data-tour-id="2">Ver Detalles</button>
+          </div>
+        </div>
+        
+        <!-- Tour Card 3 - Sarcófagos de Karajía -->
+        <div class="tour-card bg-white rounded-lg overflow-hidden shadow-md">
+          <div class="relative">
+            <img src="img/karajia.jpg" alt="Sarcófagos de Karajía" class="w-full h-56 object-cover">
+            <span class="badge bg-red-500 text-white">Oferta</span>
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-center mb-2">
+              <h3 class="text-xl font-bold text-gray-800">Sarcófagos de Karajía</h3>
+              <p class="text-indigo-600 font-bold">S/ 60</p>
+            </div>
+            <div class="flex items-center mb-4">
+              <div class="flex text-yellow-400">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+              </div>
+              <span class="text-gray-600 ml-2 text-sm">(67 reseñas)</span>
+            </div>
+            <div class="flex items-center text-gray-600 text-sm mb-4">
+              <i class="far fa-clock mr-2"></i>
+              <span>1 día</span>
+              <i class="fas fa-map-marker-alt mx-2 ml-4"></i>
+              <span>Amazonas, Perú</span>
+            </div>
+            <p class="text-gray-600 mb-6">Los misteriosos "purunmachos" de 2.5 metros de altura. Una experiencia arqueológica única.</p>
+            <button class="view-tour-details w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700 transition-colors" data-tour-id="3">Ver Detalles</button>
+          </div>
+        </div>
+        
+        <!-- Tour Card 4 - Mausoleos de Revash -->
+        <div class="tour-card bg-white rounded-lg overflow-hidden shadow-md">
+          <div class="relative">
+            <img src="img/revash.jpg" alt="Mausoleos de Revash" class="w-full h-56 object-cover">
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-center mb-2">
+              <h3 class="text-xl font-bold text-gray-800">Mausoleos de Revash</h3>
+              <p class="text-indigo-600 font-bold">S/ 70</p>
+            </div>
+            <div class="flex items-center mb-4">
+              <div class="flex text-yellow-400">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              </div>
+              <span class="text-gray-600 ml-2 text-sm">(45 reseñas)</span>
+            </div>
+            <div class="flex items-center text-gray-600 text-sm mb-4">
+              <i class="far fa-clock mr-2"></i>
+              <span>1 día</span>
+              <i class="fas fa-map-marker-alt mx-2 ml-4"></i>
+              <span>Amazonas, Perú</span>
+            </div>
+            <p class="text-gray-600 mb-6">Mausoleos de hasta 3 pisos con pinturas rupestres. Un centro funerario único de los Chachapoyas.</p>
+            <button class="view-tour-details w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700 transition-colors" data-tour-id="4">Ver Detalles</button>
+          </div>
+        </div>
+        
+        <!-- Tour Card 5 - Laguna de los Cóndores -->
+        <div class="tour-card bg-white rounded-lg overflow-hidden shadow-md">
+          <div class="relative">
+            <img src="img/laguna-condores.jpg" alt="Laguna de los Cóndores" class="w-full h-56 object-cover">
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-center mb-2">
+              <h3 class="text-xl font-bold text-gray-800">Laguna de los Cóndores</h3>
+              <p class="text-indigo-600 font-bold">S/ 150</p>
+            </div>
+            <div class="flex items-center mb-4">
+              <div class="flex text-yellow-400">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <span class="text-gray-600 ml-2 text-sm">(32 reseñas)</span>
+            </div>
+            <div class="flex items-center text-gray-600 text-sm mb-4">
+              <i class="far fa-clock mr-2"></i>
+              <span>3 días</span>
+              <i class="fas fa-map-marker-alt mx-2 ml-4"></i>
+              <span>Amazonas, Perú</span>
+            </div>
+            <p class="text-gray-600 mb-6">Trekking de 8-12 horas para descubrir mausoleos con más de 200 momias de la cultura Chachapoya.</p>
+            <button class="view-tour-details w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700 transition-colors" data-tour-id="5">Ver Detalles</button>
+          </div>
+        </div>
+        
+        <!-- Tour Card 6 - Caverna de Quiocta -->
+        <div class="tour-card bg-white rounded-lg overflow-hidden shadow-md">
+          <div class="relative">
+            <img src="img/quiocta.jpg" alt="Caverna de Quiocta" class="w-full h-56 object-cover">
+            <span class="badge bg-purple-500 text-white">Popular</span>
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-center mb-2">
+              <h3 class="text-xl font-bold text-gray-800">Caverna de Quiocta</h3>
+              <p class="text-indigo-600 font-bold">S/ 50</p>
+            </div>
+            <div class="flex items-center mb-4">
+              <div class="flex text-yellow-400">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              </div>
+              <span class="text-gray-600 ml-2 text-sm">(28 reseñas)</span>
+            </div>
+            <div class="flex items-center text-gray-600 text-sm mb-4">
+              <i class="far fa-clock mr-2"></i>
+              <span>1 día</span>
+              <i class="fas fa-map-marker-alt mx-2 ml-4"></i>
+              <span>Amazonas, Perú</span>
+            </div>
+            <p class="text-gray-600 mb-6">Explora una caverna de 580 metros con estalactitas, estalagmitas y restos arqueológicos únicos.</p>
+            <button class="view-tour-details w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700 transition-colors" data-tour-id="6">Ver Detalles</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-12 text-center">
+        <button class="bg-white border border-indigo-600 text-indigo-600 px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors font-medium">Ver Todos Los Tours</button>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Lo Que Dicen Nuestros Clientes</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Historias reales de viajeros que han vivido experiencias inolvidables con PuraAventura Tours.</p>
+      </div>
+      
+      <div class="swiper-container testimonial-swiper">
+        <div class="swiper-wrapper pb-8">
+        </div>
+        
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- About Section -->
+  <section id="about" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col lg:flex-row items-center">
+        <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Sobre PuraAventura Tours</h2>
+          <p class="text-gray-600 mb-6 leading-relaxed">Especialistas en turismo de Amazonas, PuraAventura Tours te invita a descubrir los secretos mejor guardados del norte del Perú. Desde la majestuosa Fortaleza de Kuelap hasta la imponente Catarata Gocta, ofrecemos experiencias únicas en la tierra de los Chachapoyas.</p>
+          <p class="text-gray-600 mb-6 leading-relaxed">Con guías locales certificados y un profundo conocimiento de la cultura Chachapoya, te llevamos a explorar sitios arqueológicos únicos, cascadas espectaculares y la rica biodiversidad de la región Amazonas. Cada tour está diseñado para que vivas una aventura auténtica y memorable.</p>
+          <div class="grid grid-cols-2 gap-4 mb-6">
+            <div class="flex items-center">
+              <i class="fas fa-check-circle text-green-500 mr-2 text-xl"></i>
+              <span class="text-gray-700">Guías certificados</span>
+            </div>
+            <div class="flex items-center">
+              <i class="fas fa-check-circle text-green-500 mr-2 text-xl"></i>
+              <span class="text-gray-700">Grupos reducidos</span>
+            </div>
+            <div class="flex items-center">
+              <i class="fas fa-check-circle text-green-500 mr-2 text-xl"></i>
+              <span class="text-gray-700">Hoteles de calidad</span>
+            </div>
+            <div class="flex items-center">
+              <i class="fas fa-check-circle text-green-500 mr-2 text-xl"></i>
+              <span class="text-gray-700">Atención personalizada</span>
+            </div>
+            <div class="flex items-center">
+              <i class="fas fa-check-circle text-green-500 mr-2 text-xl"></i>
+              <span class="text-gray-700">Seguro de viaje incluido</span>
+            </div>
+            <div class="flex items-center">
+              <i class="fas fa-check-circle text-green-500 mr-2 text-xl"></i>
+              <span class="text-gray-700">Satisfacción garantizada</span>
+            </div>
+          </div>
+          <button class="bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700 transition-colors">Conoce nuestro equipo</button>
+        </div>
+        <div class="lg:w-1/2">
+          <div class="grid grid-cols-2 gap-4">
+            <img src="https://cdn.pixabay.com/photo/2019/01/30/07/45/web-3963945_1280.jpg" alt="Nuestro equipo" class="rounded-lg shadow-md">
+            <img src="https://cdn.pixabay.com/photo/2015/07/02/10/40/writing-828911_1280.jpg" alt="Planificación de viajes" class="rounded-lg shadow-md mt-8">
+            <img src="https://cdn.pixabay.com/photo/2017/06/05/11/01/airport-2373727_1280.jpg" alt="Servicio al cliente" class="rounded-lg shadow-md">
+            <img src="https://cdn.pixabay.com/photo/2016/03/26/22/21/happy-1281590_1280.jpg" alt="Viajeros felices" class="rounded-lg shadow-md mt-8">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Contacta con Nosotros</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">¿Tienes alguna pregunta sobre nuestros tours o necesitas ayuda para planificar tu próximo viaje? Estamos aquí para ayudarte.</p>
+      </div>
+      
+      <div class="flex flex-col lg:flex-row">
+        <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-8">
+          <form id="contact-form" class="bg-white rounded-lg shadow-md p-8">
+            <div class="mb-6">
+              <label for="name" class="block text-gray-700 font-medium mb-2">Nombre completo</label>
+              <input type="text" id="name" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500" placeholder="Tu nombre">
+            </div>
+            <div class="mb-6">
+              <label for="email" class="block text-gray-700 font-medium mb-2">Correo electrónico</label>
+              <input type="email" id="email" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500" placeholder="tucorreo@ejemplo.com">
+            </div>
+            <div class="mb-6">
+              <label for="subject" class="block text-gray-700 font-medium mb-2">Asunto</label>
+              <input type="text" id="subject" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500" placeholder="Asunto del mensaje">
+            </div>
+            <div class="mb-6">
+              <label for="message" class="block text-gray-700 font-medium mb-2">Mensaje</label>
+              <textarea id="message" rows="5" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500" placeholder="Escribe tu mensaje aquí..."></textarea>
+            </div>
+            <button type="submit" class="w-full bg-indigo-600 text-white py-3 rounded font-medium hover:bg-indigo-700 transition-colors">Enviar Mensaje</button>
+          </form>
+        </div>
+        
+        <div class="lg:w-1/2 lg:pl-8">
+          <div class="bg-white rounded-lg shadow-md p-8 h-full">
+            <h3 class="text-xl font-bold text-gray-800 mb-6">Información de Contacto</h3>
+            <div class="space-y-6">
+              <div class="flex items-start">
+                <div class="flex-shrink-0 bg-indigo-100 p-3 rounded-full">
+                  <i class="fas fa-map-marker-alt text-indigo-600"></i>
+                </div>
+                <div class="ml-4">
+                  <h4 class="font-medium text-gray-800">Dirección</h4>
+                  <p class="text-gray-600">Calle Principal 123, Ciudad, País</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="flex-shrink-0 bg-indigo-100 p-3 rounded-full">
+                  <i class="fas fa-phone-alt text-indigo-600"></i>
+                </div>
+                <div class="ml-4">
+                  <h4 class="font-medium text-gray-800">Teléfono</h4>
+                  <p class="text-gray-600">+51 929806255</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="flex-shrink-0 bg-indigo-100 p-3 rounded-full">
+                  <i class="fas fa-envelope text-indigo-600"></i>
+                </div>
+                  <div class="ml-4">
+                    <h4 class="font-medium text-gray-800">Email</h4>
+                    <p class="text-gray-600">puraaventuratours@gmail.com</p>
+                  </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="flex-shrink-0 bg-indigo-100 p-3 rounded-full">
+                  <i class="fas fa-clock text-indigo-600"></i>
+                </div>
+                <div class="ml-4">
+                  <h4 class="font-medium text-gray-800">Horario de Atención</h4>
+                  <p class="text-gray-600">Lunes - Viernes: 9:00 - 18:00</p>
+                  <p class="text-gray-600">Sábados: 10:00 - 14:00</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="mt-8">
+              <h4 class="font-medium text-gray-800 mb-4">Síguenos</h4>
+              <div class="flex space-x-4">
+                <a href="https://www.facebook.com/puraaventuratours" target="_blank" class="bg-indigo-100 p-3 rounded-full text-indigo-600 hover:bg-indigo-200 transition-colors">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/puraaventuratours?igsh=MWg3Mm9od3M0Nm9tZg==" target="_blank" class="bg-indigo-100 p-3 rounded-full text-indigo-600 hover:bg-indigo-200 transition-colors">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/51929806255" target="_blank" class="bg-indigo-100 p-3 rounded-full text-indigo-600 hover:bg-indigo-200 transition-colors">
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="mailto:puraaventuratours@gmail.com" class="bg-indigo-100 p-3 rounded-full text-indigo-600 hover:bg-indigo-200 transition-colors">
+                  <i class="fas fa-envelope"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- FAQ Section -->
+  <section id="faq" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Preguntas Frecuentes</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Resolvemos tus dudas más comunes sobre nuestros tours y servicios</p>
+      </div>
+      
+      <div class="max-w-3xl mx-auto">
+        <div class="faq-item mb-4">
+          <div class="faq-question flex justify-between items-center p-4 bg-gray-50 rounded-t-lg">
+            <h3 class="text-lg font-semibold text-gray-800">¿Qué incluye el precio del tour?</h3>
+            <i class="fas fa-chevron-down text-indigo-600 transition-transform"></i>
+          </div>
+          <div class="faq-answer p-4 bg-gray-50 rounded-b-lg">
+            <p class="text-gray-600">Todos nuestros tours incluyen transporte ida y vuelta, guía profesional certificado, entradas a los atractivos, seguro de viaje, almuerzo (dependiendo del tour) y agua embotellada. Los detalles específicos se indican en cada tour.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item mb-4">
+          <div class="faq-question flex justify-between items-center p-4 bg-gray-50 rounded-t-lg">
+            <h3 class="text-lg font-semibold text-gray-800">¿Cuántas personas participan por tour?</h3>
+            <i class="fas fa-chevron-down text-indigo-600 transition-transform"></i>
+          </div>
+          <div class="faq-answer p-4 bg-gray-50 rounded-b-lg">
+            <p class="text-gray-600">Nuestros grupos son reducidos (6-15 personas máximo) para garantizar una experiencia personalizada y de calidad. Esto permite interacción directa con el guía y mayor comodidad durante el recorrido.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item mb-4">
+          <div class="faq-question flex justify-between items-center p-4 bg-gray-50 rounded-t-lg">
+            <h3 class="text-lg font-semibold text-gray-800">¿Puedo cancelar o modificar mi reserva?</h3>
+            <i class="fas fa-chevron-down text-indigo-600 transition-transform"></i>
+          </div>
+          <div class="faq-answer p-4 bg-gray-50 rounded-b-lg">
+            <p class="text-gray-600">Sí, aceptamos cancelaciones hasta 48 horas antes del tour con reembolso del 80%. Las modificaciones deben hacerse con al menos 24 horas de anticipación sujetas a disponibilidad.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item mb-4">
+          <div class="faq-question flex justify-between items-center p-4 bg-gray-50 rounded-t-lg">
+            <h3 class="text-lg font-semibold text-gray-800">¿Necesito estar en buena forma física?</h3>
+            <i class="fas fa-chevron-down text-indigo-600 transition-transform"></i>
+          </div>
+          <div class="faq-answer p-4 bg-gray-50 rounded-b-lg">
+            <p class="text-gray-600">La mayoría de nuestros tours son de dificultad baja a media. Sin embargo, para tours como la Laguna de los Cóndores se requiere buena condición física. Consulta la dificultad en la descripción de cada tour o contáctanos para recomendarte el mejor tour según tu condición física.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item mb-4">
+          <div class="faq-question flex justify-between items-center p-4 bg-gray-50 rounded-t-lg">
+            <h3 class="text-lg font-semibold text-gray-800">¿Qué debo llevar al tour?</h3>
+            <i class="fas fa-chevron-down text-indigo-600 transition-transform"></i>
+          </div>
+          <div class="faq-answer p-4 bg-gray-50 rounded-b-lg">
+            <p class="text-gray-600">Recomendamos: ropa cómoda y abrigadora, zapatos de trekking, bloqueador solar, gorra o sombrero, cámara, agua adicional si lo deseas, y dinero para gastos personales.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item mb-4">
+          <div class="faq-question flex justify-between items-center p-4 bg-gray-50 rounded-t-lg">
+            <h3 class="text-lg font-semibold text-gray-800">¿Hay tours privados disponibles?</h3>
+            <i class="fas fa-chevron-down text-indigo-600 transition-transform"></i>
+          </div>
+          <div class="faq-answer p-4 bg-gray-50 rounded-b-lg">
+            <p class="text-gray-600">Sí, ofrecemos tours privados y personalizados. Contáctanos directamente por WhatsApp o email para conocer precios y disponibilidad según tus preferencias.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/51929806255?text=Hola%20PuraAventura%20Tours,%20quiero%20reservar%20un%20tour" target="_blank" class="whatsapp-float" title="Contáctanos por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-xl font-bold mb-4">PuraAventura<span class="text-indigo-400">Tours</span></h3>
+          <p class="text-gray-400 mb-6">Creando experiencias de viaje inolvidables desde 2010.</p>
+          <div class="flex space-x-4">
+            <a href="https://www.facebook.com/puraaventuratours" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/puraaventuratours?igsh=MWg3Mm9od3M0Nm9tZg==" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/51929806255" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="mailto:puraaventuratours@gmail.com" class="text-gray-400 hover:text-white transition-colors">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="text-lg font-medium mb-4">Enlaces Rápidos</h4>
+          <ul class="space-y-2">
+            <li><a href="#tours" class="text-gray-400 hover:text-white transition-colors">Tours</a></li>
+            <li><a href="#about" class="text-gray-400 hover:text-white transition-colors">Nosotros</a></li>
+            <li><a href="#faq" class="text-gray-400 hover:text-white transition-colors">FAQ</a></li>
+            <li><a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contacto</a></li>
+            <li><a href="javascript:void(0)" class="text-gray-400 hover:text-white transition-colors">Política de Privacidad</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="text-lg font-medium mb-4">Tours Populares</h4>
+          <ul class="space-y-2">
+            <li><a href="javascript:void(0)" class="text-gray-400 hover:text-white transition-colors">Fortaleza de Kuelap</a></li>
+            <li><a href="javascript:void(0)" class="text-gray-400 hover:text-white transition-colors">Catarata Gocta</a></li>
+            <li><a href="javascript:void(0)" class="text-gray-400 hover:text-white transition-colors">Sarcófagos de Karajía</a></li>
+            <li><a href="javascript:void(0)" class="text-gray-400 hover:text-white transition-colors">Mausoleos de Revash</a></li>
+            <li><a href="javascript:void(0)" class="text-gray-400 hover:text-white transition-colors">Laguna de los Cóndores</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="text-lg font-medium mb-4">Contáctanos</h4>
+          <ul class="space-y-2">
+            <li class="flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-2"></i>
+              <span class="text-gray-400">Calle Principal 123, Ciudad, País</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-phone-alt mt-1 mr-2"></i>
+              <span class="text-gray-400">+51 929806255</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-envelope mt-1 mr-2"></i>
+              <span class="text-gray-400">puraaventuratours@gmail.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <hr class="border-gray-700 my-8">
+      
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <p class="text-gray-400">&copy; 2025 PuraAventura Tours. Todos los derechos reservados.</p>
+        <div class="flex space-x-6 mt-4 md:mt-0">
+          <a href="javascript:void(0)" class="text-gray-400 hover:text-white transition-colors">Términos y Condiciones</a>
+          <a href="javascript:void(0)" class="text-gray-400 hover:text-white transition-colors">Política de Privacidad</a>
+          <a href="javascript:void(0)" class="text-gray-400 hover:text-white transition-colors">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Tour Detail Modal -->
+  <div id="tour-modal" class="fixed inset-0 z-50 overflow-auto bg-black bg-opacity-50 flex items-center justify-center hidden">
+    <div class="bg-white w-full max-w-4xl rounded-lg shadow-xl max-h-screen overflow-y-auto">
+      <div class="p-6">
+        <div class="flex justify-between items-center mb-6">
+          <h2 id="modal-title" class="text-2xl font-bold text-gray-800">Detalles del Tour</h2>
+          <button id="close-modal" class="text-gray-500 hover:text-gray-800">
+            <i class="fas fa-times text-2xl"></i>
+          </button>
+        </div>
+        
+        <!-- Tour Gallery -->
+        <div class="tour-gallery mb-8">
+          <div class="swiper-container gallery-swiper">
+            <div class="swiper-wrapper" id="gallery-wrapper">
+              <!-- Images will be added dynamically -->
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+          </div>
+        </div>
+        
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div class="lg:col-span-2">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">Descripción</h3>
+            <p id="tour-description" class="text-gray-600 mb-6">Cargando descripción...</p>
+            
+            <h3 class="text-xl font-bold text-gray-800 mb-4">Itinerario</h3>
+            <div id="tour-itinerary" class="space-y-4 mb-6">
+              <!-- Itinerary items will be added dynamically -->
+            </div>
+            
+            <h3 class="text-xl font-bold text-gray-800 mb-4">Incluye</h3>
+            <ul id="tour-includes" class="list-disc pl-5 text-gray-600 mb-6">
+              <!-- Included items will be added dynamically -->
+            </ul>
+            
+            <h3 class="text-xl font-bold text-gray-800 mb-4">Mapa</h3>
+            <div id="map" class="h-80 mb-6"></div>
+          </div>
+          
+          <div class="lg:col-span-1">
+            <div class="bg-gray-50 rounded-lg p-6 sticky top-4">
+              <div class="text-center mb-4">
+                <h3 id="tour-price" class="text-2xl font-bold text-indigo-600">€599</h3>
+                <p class="text-gray-500">por persona</p>
+              </div>
+              
+              <div class="space-y-4 mb-6">
+                <div class="flex items-center">
+                  <i class="far fa-calendar-alt text-indigo-600 mr-2"></i>
+                  <div>
+                    <p class="text-gray-700 font-medium">Duración</p>
+                    <p id="tour-duration" class="text-gray-600">7 días</p>
+                  </div>
+                </div>
+                <div class="flex items-center">
+                  <i class="fas fa-users text-indigo-600 mr-2"></i>
+                  <div>
+                    <p class="text-gray-700 font-medium">Tamaño del grupo</p>
+                    <p id="tour-group-size" class="text-gray-600">10-15 personas</p>
+                  </div>
+                </div>
+                <div class="flex items-center">
+                  <i class="fas fa-language text-indigo-600 mr-2"></i>
+                  <div>
+                    <p class="text-gray-700 font-medium">Idiomas</p>
+                    <p id="tour-languages" class="text-gray-600">Español, Inglés</p>
+                  </div>
+                </div>
+                <div class="flex items-center">
+                  <i class="fas fa-calendar-check text-indigo-600 mr-2"></i>
+                  <div>
+                    <p class="text-gray-700 font-medium">Próximas fechas</p>
+                    <p id="tour-dates" class="text-gray-600">15 Jun, 22 Jul, 10 Ago</p>
+                  </div>
+                </div>
+              </div>
+              
+              <button id="book-now-btn" class="w-full bg-indigo-600 text-white py-3 rounded font-medium hover:bg-indigo-700 transition-colors">Reservar Ahora</button>
+              
+              <div class="mt-6 text-center">
+                <p class="text-gray-600 text-sm">¿Tienes preguntas?</p>
+                <a href="#contact" class="text-indigo-600 hover:text-indigo-800 font-medium text-sm">Contáctanos</a>
+              </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-md p-6 mt-6 hidden">
+              <h3 class="text-xl font-bold text-gray-800 mb-4">Opiniones de clientes</h3>
+              <div class="flex items-center mb-4">
+                <div class="flex text-yellow-400 mr-2">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span id="tour-rating" class="text-gray-600">4.5/5</span>
+              </div>
+              
+              <div class="space-y-4" id="tour-reviews">
+                <!-- Reviews will be added dynamically -->
+              </div>
+              
+              <a href="javascript:void(0)" class="text-indigo-600 hover:text-indigo-800 font-medium text-sm block text-center mt-4">Ver todas las opiniones</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Booking Modal -->
+  <div id="booking-modal" class="fixed inset-0 z-50 overflow-auto bg-black bg-opacity-50 flex items-center justify-center hidden">
+    <div class="bg-white w-full max-w-2xl rounded-lg shadow-xl max-h-screen overflow-y-auto">
+      <div class="p-6">
+        <div class="flex justify-between items-center mb-6">
+          <h2 id="booking-title" class="text-2xl font-bold text-gray-800">Reservar Tour</h2>
+          <button id="close-booking-modal" class="text-gray-500 hover:text-gray-800">
+            <i class="fas fa-times text-2xl"></i>
+          </button>
+        </div>
+        
+        <form id="booking-form">
+          <div class="mb-6">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">Datos personales</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label for="first-name" class="block text-gray-700 font-medium mb-2">Nombre</label>
+                <input type="text" id="first-name" name="first-name" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500" required>
+              </div>
+              <div>
+                <label for="last-name" class="block text-gray-700 font-medium mb-2">Apellidos</label>
+                <input type="text" id="last-name" name="last-name" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500" required>
+              </div>
+              <div>
+                <label for="booking-email" class="block text-gray-700 font-medium mb-2">Email</label>
+                <input type="email" id="booking-email" name="email" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500" required>
+              </div>
+              <div>
+                <label for="phone" class="block text-gray-700 font-medium mb-2">Teléfono</label>
+                <input type="tel" id="phone" name="phone" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500" required>
+              </div>
+            </div>
+          </div>
+          
+          <div class="mb-6">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">Detalles del viaje</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label for="travel-date" class="block text-gray-700 font-medium mb-2">Fecha de viaje</label>
+                <select id="travel-date" name="travel-date" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500" required>
+                  <option value="">Selecciona una fecha</option>
+                  <option value="2025-06-15">15 de junio, 2025</option>
+                  <option value="2025-07-22">22 de julio, 2025</option>
+                  <option value="2025-08-10">10 de agosto, 2025</option>
+                </select>
+              </div>
+              <div>
+                <label for="travelers" class="block text-gray-700 font-medium mb-2">Número de viajeros</label>
+                <div class="flex items-center">
+                  <button type="button" id="decrease-travelers" class="bg-gray-200 px-3 py-1 rounded-l">-</button>
+                  <input type="number" id="travelers" name="travelers" class="w-full border-t border-b border-gray-300 text-center py-1" value="2" min="1" max="10" readonly>
+                  <button type="button" id="increase-travelers" class="bg-gray-200 px-3 py-1 rounded-r">+</button>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4">
+              <label for="special-requests" class="block text-gray-700 font-medium mb-2">Requerimientos especiales (opcional)</label>
+              <textarea id="special-requests" name="special-requests" rows="3" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500"></textarea>
+            </div>
+          </div>
+          
+          <div class="mb-6">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">Información de pago</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="md:col-span-2">
+                <label for="card-name" class="block text-gray-700 font-medium mb-2">Nombre en la tarjeta</label>
+                <input type="text" id="card-name" name="card-name" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500" required>
+              </div>
+              <div class="md:col-span-2">
+                <label for="card-number" class="block text-gray-700 font-medium mb-2">Número de tarjeta</label>
+                <input type="text" id="card-number" name="card-number" placeholder="XXXX XXXX XXXX XXXX" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500" required>
+              </div>
+              <div>
+                <label for="expiry-date" class="block text-gray-700 font-medium mb-2">Fecha de expiración</label>
+                <input type="text" id="expiry-date" name="expiry-date" placeholder="MM/YY" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500" required>
+              </div>
+              <div>
+                <label for="cvv" class="block text-gray-700 font-medium mb-2">CVV</label>
+                <input type="text" id="cvv" name="cvv" placeholder="XXX" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-indigo-500" required>
+              </div>
+            </div>
+          </div>
+          
+          <div class="mb-6">
+            <div class="flex items-center">
+              <input type="checkbox" id="terms" name="terms" class="mr-2" required>
+              <label for="terms" class="text-gray-700">He leído y acepto los <a href="javascript:void(0)" class="text-indigo-600 hover:text-indigo-800">términos y condiciones</a></label>
+            </div>
+          </div>
+          
+          <div class="text-right">
+            <div id="booking-total" class="text-xl font-bold text-gray-800 mb-4">Total: <span id="total-price">€599</span></div>
+            <button type="submit" class="bg-indigo-600 text-white px-6 py-3 rounded font-medium hover:bg-indigo-700 transition-colors">Completar Reserva</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Confirmation Modal -->
+  <div id="confirmation-modal" class="fixed inset-0 z-50 overflow-auto bg-black bg-opacity-50 flex items-center justify-center hidden">
+    <div class="bg-white w-full max-w-md rounded-lg shadow-xl">
+      <div class="p-6 text-center">
+        <div class="w-16 h-16 mx-auto mb-4 bg-green-100 rounded-full flex items-center justify-center">
+          <i class="fas fa-check text-3xl text-green-500"></i>
+        </div>
+        <h2 class="text-2xl font-bold text-gray-800 mb-4">¡Reserva Confirmada!</h2>
+        <p class="text-gray-600 mb-6">Tu reserva ha sido procesada correctamente. Hemos enviado un correo electrónico con los detalles de tu reserva.</p>
+        
+        <div class="bg-gray-50 p-4 rounded-lg mb-6">
+          <p class="text-gray-700 font-medium">Referencia de reserva: <span id="booking-reference" class="font-bold">BK123456</span></p>
+        </div>
+        
+        <button id="close-confirmation" class="bg-indigo-600 text-white px-6 py-3 rounded font-medium hover:bg-indigo-700 transition-colors">Aceptar</button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Loading Modal -->
+  <div id="loading-modal" class="fixed inset-0 z-50 overflow-auto bg-black bg-opacity-50 flex items-center justify-center hidden">
+    <div class="bg-white w-full max-w-md rounded-lg shadow-xl p-8 text-center">
+      <div class="w-16 h-16 mx-auto mb-4">
+        <i class="fas fa-spinner loading-spinner text-4xl text-indigo-600"></i>
+      </div>
+      <h2 class="text-xl font-bold text-gray-800 mb-2">Procesando tu reserva</h2>
+      <p class="text-gray-600">Por favor, espera mientras procesamos tu pago...</p>
+    </div>
+  </div>
+  
+  <!-- Back to top button -->
+  <button id="back-to-top" class="fixed bottom-6 right-6 bg-indigo-600 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 transition-opacity duration-300">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Mobile menu toggle
+      const mobileMenuButton = document.getElementById('mobile-menu-button');
+      const mobileMenu = document.getElementById('mobile-menu');
+      
+      mobileMenuButton.addEventListener('click', function() {
+        mobileMenu.classList.toggle('hidden');
+      });
+      
+      // Testimonial Swiper
+      const testimonialSwiper = new Swiper('.testimonial-swiper', {
+        slidesPerView: 1,
+        spaceBetween: 30,
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+        breakpoints: {
+          640: {
+            slidesPerView: 1,
+          },
+          768: {
+            slidesPerView: 2,
+          },
+          1024: {
+            slidesPerView: 3,
+          },
+        },
+        autoplay: {
+          delay: 5000,
+        },
+      });
+      
+      // Gallery Swiper
+      const gallerySwiper = new Swiper('.gallery-swiper', {
+        slidesPerView: 1,
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+      });
+      
+      // Sticky header
+      const header = document.getElementById('main-header');
+      const headerHeight = header.offsetHeight;
+      
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > headerHeight) {
+          header.classList.add('header-sticky');
+          document.body.style.paddingTop = headerHeight + 'px';
+        } else {
+          header.classList.remove('header-sticky');
+          document.body.style.paddingTop = '0';
+        }
+        
+        // Back to top button visibility
+        const backToTopButton = document.getElementById('back-to-top');
+        if (window.scrollY > 300) {
+          backToTopButton.style.opacity = '1';
+        } else {
+          backToTopButton.style.opacity = '0';
+        }
+      });
+      
+      // Back to top functionality
+      document.getElementById('back-to-top').addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+      
+      // Tour detail modal
+      const tourModal = document.getElementById('tour-modal');
+      const closeModalBtn = document.getElementById('close-modal');
+      const viewTourButtons = document.querySelectorAll('.view-tour-details');
+      
+      // Tour data (simplified for demo)
+      const tourData = {
+        1: {
+          title: 'Fortaleza de Kuelap',
+          price: 'S/ 120',
+          duration: '1 día',
+          groupSize: '8-15 personas',
+          languages: 'Español, Inglés',
+          dates: 'Todos los días 8:00 - 16:00',
+          description: 'Descubre la "Machu Picchu del Norte" en este tour único a la Fortaleza de Kuelap. Construida por la cultura Chachapoya entre los siglos VI y XVI, esta impresionante ciudadela fortificada se encuentra a 3,000 metros de altitud. Incluye el teleférico más moderno del Perú para acceder cómodamente al sitio arqueológico.',
+          itinerary: [
+            { day: '08:00', title: 'Salida desde Chachapoyas', description: 'Recogida en hotel y traslado hacia Nuevo Tingo.' },
+            { day: '09:30', title: 'Teleférico a Kuelap', description: 'Viaje en teleférico de 20 minutos con vistas espectaculares del valle.' },
+            { day: '10:00', title: 'Visita guiada a Kuelap', description: 'Recorrido por la fortaleza, templos y estructuras circulares.' },
+            { day: '12:00', title: 'Tiempo libre', description: 'Exploración independiente y fotografía.' },
+            { day: '14:00', title: 'Regreso', description: 'Retorno en teleférico y traslado a Chachapoyas.' }
+          ],
+          includes: [
+            'Transporte ida y vuelta desde Chachapoyas',
+            'Ticket de teleférico (ida y vuelta)',
+            'Entrada al complejo arqueológico',
+            'Guía turístico especializado',
+            'Almuerzo tipo box lunch',
+            'Seguro de viaje',
+            'Botella de agua'
+          ],
+          rating: '4.8/5',
+          reviews: [],
+          gallery: [
+            'img/kuelap.jpg',
+            'img/kuelap.jpg',
+            'img/kuelap.jpg'
+          ],
+          mapCoordinates: [-6.4189, -77.9256]
+        },
+        2: {
+          title: 'Catarata Gocta',
+          price: 'S/ 80',
+          duration: '1 día',
+          groupSize: '6-12 personas',
+          languages: 'Español, Inglés',
+          dates: 'Todos los días 7:00 - 17:30',
+          description: 'Descubre la tercera cascada más alta del mundo con 771 metros de altura. Una caminata inolvidable de 2.5 horas por el bosque nuboso de Amazonas, donde podrás observar la rica biodiversidad de la región y disfrutar de la majestuosidad de esta impresionante caída de agua.',
+          itinerary: [
+            { day: '07:00', title: 'Salida desde Chachapoyas', description: 'Traslado hacia el pueblo de Cocachimba.' },
+            { day: '08:30', title: 'Inicio de caminata', description: 'Caminata de 6.3 km por el bosque nuboso.' },
+            { day: '11:00', title: 'Llegada a Gocta', description: 'Tiempo para admirar la cascada y tomar fotografías.' },
+            { day: '12:00', title: 'Almuerzo', description: 'Almuerzo en el área de la cascada.' },
+            { day: '13:00', title: 'Regreso', description: 'Caminata de regreso a Cocachimba.' },
+            { day: '15:30', title: 'Retorno a Chachapoyas', description: 'Traslado de regreso a la ciudad.' }
+          ],
+          includes: [
+            'Transporte ida y vuelta',
+            'Guía especializado en naturaleza',
+            'Entrada al parque',
+            'Almuerzo en la cascada',
+            'Bastones de trekking',
+            'Seguro de viaje',
+            'Botella de agua'
+          ],
+          rating: '4.9/5',
+          reviews: [],
+          gallery: [
+            'img/gocta.jpg',
+            'img/gocta.jpg',
+            'img/gocta.jpg'
+          ],
+          mapCoordinates: [-6.0167, -77.8833]
+        },
+        3: {
+          title: 'Sarcófagos de Karajía',
+          price: 'S/ 60',
+          duration: '1 día',
+          groupSize: '6-10 personas',
+          languages: 'Español, Inglés',
+          dates: 'Todos los días 8:00 - 17:00',
+          description: 'Conoce los misteriosos "purunmachos" de Karajía, sarcófagos antropomorfos de 2.5 metros de altura construidos por la cultura Chachapoya. Estos impresionantes ataúdes están ubicados en un acantilado y representan una de las tradiciones funerarias más únicas del Perú.',
+          itinerary: [
+            { day: '08:00', title: 'Salida desde Chachapoyas', description: 'Traslado hacia la comunidad de Cruzpata.' },
+            { day: '10:00', title: 'Caminata a Karajía', description: 'Caminata de 1 km hacia los sarcófagos.' },
+            { day: '10:30', title: 'Visita a los Sarcófagos', description: 'Observación y explicación de los purunmachos.' },
+            { day: '12:00', title: 'Almuerzo', description: 'Almuerzo en Cruzpata.' },
+            { day: '13:30', title: 'Regreso', description: 'Retorno a Chachapoyas.' }
+          ],
+          includes: [
+            'Transporte ida y vuelta',
+            'Guía especializado en arqueología',
+            'Entrada al sitio arqueológico',
+            'Almuerzo en Cruzpata',
+            'Seguro de viaje',
+            'Botella de agua'
+          ],
+          rating: '4.6/5',
+          reviews: [],
+          gallery: [
+            'img/karajia.jpg',
+            'img/karajia.jpg',
+            'img/karajia.jpg'
+          ],
+          mapCoordinates: [-6.1167, -77.9167]
+        },
+        4: {
+          title: 'Mausoleos de Revash',
+          price: 'S/ 70',
+          duration: '1 día',
+          groupSize: '6-12 personas',
+          languages: 'Español, Inglés',
+          dates: 'Todos los días 8:00 - 17:00',
+          description: 'Mausoleos de hasta 3 pisos con pinturas rupestres. Un centro funerario único de los Chachapoyas.',
+          itinerary: [],
+          includes: [],
+          rating: '4.5/5',
+          reviews: [],
+          gallery: [
+            'img/revash.jpg',
+            'img/revash.jpg',
+            'img/revash.jpg'
+          ],
+          mapCoordinates: [0, 0]
+        },
+        5: {
+          title: 'Laguna de los Cóndores',
+          price: 'S/ 150',
+          duration: '3 días',
+          groupSize: '6-12 personas',
+          languages: 'Español, Inglés',
+          dates: 'Consulta disponibilidad',
+          description: 'Trekking de 8-12 horas para descubrir mausoleos con más de 200 momias de la cultura Chachapoya.',
+          itinerary: [],
+          includes: [],
+          rating: '5/5',
+          reviews: [],
+          gallery: [
+            'img/laguna-condores.jpg',
+            'img/laguna-condores.jpg',
+            'img/laguna-condores.jpg'
+          ],
+          mapCoordinates: [0, 0]
+        },
+        6: {
+          title: 'Caverna de Quiocta',
+          price: 'S/ 50',
+          duration: '1 día',
+          groupSize: '6-10 personas',
+          languages: 'Español, Inglés',
+          dates: 'Todos los días',
+          description: 'Explora una caverna de 580 metros con estalactitas, estalagmitas y restos arqueológicos únicos.',
+          itinerary: [],
+          includes: [],
+          rating: '4.7/5',
+          reviews: [],
+          gallery: [
+            'img/quiocta.jpg',
+            'img/quiocta.jpg',
+            'img/quiocta.jpg'
+          ],
+          mapCoordinates: [0, 0]
+        }
+      };
+      
+      // Show tour details modal
+      viewTourButtons.forEach(button => {
+        button.addEventListener('click', function() {
+          const tourId = this.getAttribute('data-tour-id');
+          const tour = tourData[tourId];
+          
+          if (!tour) return;
+          
+          // Set tour details in modal
+          document.getElementById('modal-title').textContent = tour.title;
+          document.getElementById('tour-description').textContent = tour.description;
+          document.getElementById('tour-price').textContent = tour.price;
+          document.getElementById('tour-duration').textContent = tour.duration;
+          document.getElementById('tour-group-size').textContent = tour.groupSize;
+          document.getElementById('tour-languages').textContent = tour.languages;
+          document.getElementById('tour-dates').textContent = tour.dates;
+          document.getElementById('tour-rating').textContent = tour.rating;
+          
+          // Clear and populate gallery
+          const galleryWrapper = document.getElementById('gallery-wrapper');
+          galleryWrapper.innerHTML = '';
+          
+          tour.gallery.forEach(imageUrl => {
+            const slide = document.createElement('div');
+            slide.className = 'swiper-slide';
+            slide.style.backgroundImage = `url(${imageUrl})`;
+            galleryWrapper.appendChild(slide);
+          });
+          
+          // Clear and populate itinerary
+          const itineraryContainer = document.getElementById('tour-itinerary');
+          itineraryContainer.innerHTML = '';
+          
+          tour.itinerary.forEach(item => {
+            const itineraryItem = document.createElement('div');
+            itineraryItem.className = 'border-l-4 border-indigo-500 pl-4';
+            itineraryItem.innerHTML = `
+              <h4 class="font-bold text-gray-800">${item.day}: ${item.title}</h4>
+              <p class="text-gray-600">${item.description}</p>
+            `;
+            itineraryContainer.appendChild(itineraryItem);
+          });
+          
+          // Clear and populate includes
+          const includesContainer = document.getElementById('tour-includes');
+          includesContainer.innerHTML = '';
+          
+          tour.includes.forEach(item => {
+            const includesItem = document.createElement('li');
+            includesItem.className = 'mb-1';
+            includesItem.textContent = item;
+            includesContainer.appendChild(includesItem);
+          });
+          
+          // Clear and populate reviews
+          const reviewsContainer = document.getElementById('tour-reviews');
+          reviewsContainer.innerHTML = '';
+          
+          tour.reviews.forEach(review => {
+            const reviewItem = document.createElement('div');
+            reviewItem.className = 'border-b border-gray-200 pb-3';
+            
+            let stars = '';
+            for (let i = 0; i < 5; i++) {
+              if (i < review.rating) {
+                stars += '<i class="fas fa-star text-yellow-400"></i>';
+              } else {
+                stars += '<i class="far fa-star text-yellow-400"></i>';
+              }
+            }
+            
+            reviewItem.innerHTML = `
+              <div class="flex items-center justify-between mb-1">
+                <h5 class="font-medium text-gray-800">${review.name}</h5>
+                <span class="text-sm text-gray-600">${review.date}</span>
+              </div>
+              <div class="flex text-sm mb-1">
+                ${stars}
+              </div>
+              <p class="text-gray-600 text-sm">${review.comment}</p>
+            `;
+            reviewsContainer.appendChild(reviewItem);
+          });
+          
+          // Initialize map
+          setTimeout(() => {
+            if (window.myMap) {
+              window.myMap.remove();
+            }
+            
+            window.myMap = L.map('map').setView(tour.mapCoordinates, 10);
+            
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+              attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            }).addTo(window.myMap);
+            
+            L.marker(tour.mapCoordinates).addTo(window.myMap)
+              .bindPopup(tour.title)
+              .openPopup();
+              
+            // Force map redraw
+            window.myMap.invalidateSize();
+          }, 300);
+          
+          // Update booking button with tour ID
+          document.getElementById('book-now-btn').setAttribute('data-tour-id', tourId);
+          
+          // Show modal
+          tourModal.classList.remove('hidden');
+          
+          // Initialize/update gallery swiper
+          gallerySwiper.update();
+        });
+      });
+      
+      // Close tour detail modal
+      closeModalBtn.addEventListener('click', function() {
+        tourModal.classList.add('hidden');
+      });
+      
+      // Booking modal functionality
+      const bookingModal = document.getElementById('booking-modal');
+      const closeBookingModalBtn = document.getElementById('close-booking-modal');
+      const bookNowBtn = document.getElementById('book-now-btn');
+      const loadingModal = document.getElementById('loading-modal');
+      const confirmationModal = document.getElementById('confirmation-modal');
+      
+      // Open booking modal
+      bookNowBtn.addEventListener('click', function() {
+        const tourId = this.getAttribute('data-tour-id');
+        const tour = tourData[tourId];
+        
+        if (!tour) return;
+        
+        document.getElementById('booking-title').textContent = `Reservar: ${tour.title}`;
+        document.getElementById('total-price').textContent = tour.price;
+        
+        tourModal.classList.add('hidden');
+        bookingModal.classList.remove('hidden');
+      });
+      
+      // Close booking modal
+      closeBookingModalBtn.addEventListener('click', function() {
+        bookingModal.classList.add('hidden');
+      });
+      
+      // Traveler count buttons
+      document.getElementById('decrease-travelers').addEventListener('click', function() {
+        const travelersInput = document.getElementById('travelers');
+        let currentValue = parseInt(travelersInput.value);
+        if (currentValue > 1) {
+          travelersInput.value = currentValue - 1;
+        }
+      });
+      
+      document.getElementById('increase-travelers').addEventListener('click', function() {
+        const travelersInput = document.getElementById('travelers');
+        let currentValue = parseInt(travelersInput.value);
+        if (currentValue < 10) {
+          travelersInput.value = currentValue + 1;
+        }
+      });
+      
+      // Form submission
+      document.getElementById('booking-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Validate form (basic validation for demo)
+        const form = this;
+        const inputs = form.querySelectorAll('input[required], select[required], textarea[required]');
+        let isValid = true;
+        
+        inputs.forEach(input => {
+          if (!input.value.trim()) {
+            input.classList.add('border-red-500');
+            isValid = false;
+          } else {
+            input.classList.remove('border-red-500');
+          }
+        });
+        
+        if (!isValid) {
+          return;
+        }
+        
+        // Show loading modal
+        bookingModal.classList.add('hidden');
+        loadingModal.classList.remove('hidden');
+        
+        // Simulate API call
+        setTimeout(() => {
+          loadingModal.classList.add('hidden');
+          
+          // Generate random booking reference
+          const bookingRef = 'BK' + Math.floor(100000 + Math.random() * 900000);
+          document.getElementById('booking-reference').textContent = bookingRef;
+          
+          // Update cart count
+          const cartCount = document.getElementById('cart-count');
+          cartCount.textContent = parseInt(cartCount.textContent) + 1;
+          
+          confirmationModal.classList.remove('hidden');
+        }, 2000);
+      });
+      
+      // Close confirmation modal
+      document.getElementById('close-confirmation').addEventListener('click', function() {
+        confirmationModal.classList.add('hidden');
+      });
+      
+      // Contact form submission
+      document.getElementById('contact-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Basic form validation
+        const form = this;
+        const inputs = form.querySelectorAll('input, textarea');
+        let isValid = true;
+        
+        inputs.forEach(input => {
+          if (!input.value.trim()) {
+            input.classList.add('border-red-500');
+            isValid = false;
+          } else {
+            input.classList.remove('border-red-500');
+          }
+        });
+        
+        if (!isValid) {
+          return;
+        }
+        
+        // Clear form
+        form.reset();
+        
+        // Show success message
+        const formContainer = form.parentElement;
+        const successMessage = document.createElement('div');
+        successMessage.className = 'bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded relative mb-4';
+        successMessage.innerHTML = `
+          <strong class="font-bold">¡Mensaje enviado!</strong>
+          <span class="block sm:inline"> Nos pondremos en contacto contigo lo antes posible.</span>
+        `;
+        
+        formContainer.insertBefore(successMessage, form);
+        
+        // Remove success message after 5 seconds
+        setTimeout(() => {
+          successMessage.remove();
+        }, 5000);
+      });
+      
+      // Close modal when clicking outside
+      window.addEventListener('click', function(event) {
+        if (event.target === tourModal) {
+          tourModal.classList.add('hidden');
+        }
+        if (event.target === bookingModal) {
+          bookingModal.classList.add('hidden');
+        }
+        if (event.target === confirmationModal) {
+          confirmationModal.classList.add('hidden');
+        }
+      });
+      
+      // Animate elements when they come into view
+      const animateOnScroll = () => {
+        const elements = document.querySelectorAll('.tour-card, .testimonial-card');
+        
+        elements.forEach(element => {
+          const elementPosition = element.getBoundingClientRect().top;
+          const screenPosition = window.innerHeight / 1.3;
+          
+          if (elementPosition < screenPosition) {
+            element.classList.add('slide-in');
+          }
+        });
+      };
+      
+      // Run animation on scroll
+      window.addEventListener('scroll', animateOnScroll);
+      // Run once on page load
+      animateOnScroll();
+      
+      // FAQ functionality
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(item => {
+        const question = item.querySelector('.faq-question');
+        question.addEventListener('click', () => {
+          const isActive = item.classList.contains('active');
+          
+          // Close all other FAQ items
+          faqItems.forEach(faq => {
+            if (faq !== item) {
+              faq.classList.remove('active');
+            }
+          });
+          
+          // Toggle current FAQ item
+          item.classList.toggle('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
+
+
